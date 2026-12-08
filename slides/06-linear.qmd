@@ -74,7 +74,7 @@ text(8,4, substitute(s[epsilon]^2 == xxx, list(xxx=round(var(yres),1))), cex=2)
 
 \begin{align}
   \text{Gesamtvarianz} &= \text{erklärte Varianz} & + & \text{Restvarianz}\\
-                  ^2_y &= s^2_{y|x}               & + & s^2_{\varepsilon}
+                 s^2_y &= s^2_{y|x}               & + & s^2_{\varepsilon}
 \end{align}
 
 
